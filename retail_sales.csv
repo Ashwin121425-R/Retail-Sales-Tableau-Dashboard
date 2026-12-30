@@ -1,0 +1,31 @@
+﻿sale_id,sale_date,customer_id,customer_name,city,product_id,product_name,category,quantity,selling_price
+1,05-01-2026,1,Arun,Chennai,101,Laptop,Electronics,1,55000
+2,10-01-2026,2,Priya,Bangalore,103,Headphones,Electronics,2,2500
+3,15-01-2026,3,Rahul,Mumbai,102,Smartphone,Electronics,1,25000
+4,20-01-2026,4,Sneha,Chennai,105,Mouse,Accessories,3,800
+5,25-01-2026,5,Karthik,Hyderabad,106,Office Chair,Furniture,1,7000
+6,03-02-2026,6,Divya,Coimbatore,107,Study Table,Furniture,1,12000
+7,08-02-2026,7,Vijay,Bangalore,104,Keyboard,Accessories,2,1500
+8,12-02-2026,8,Anjali,Mumbai,108,Monitor,Electronics,1,15000
+9,18-02-2026,1,Arun,Chennai,109,Backpack,Accessories,2,1800
+10,25-02-2026,2,Priya,Bangalore,110,Bookshelf,Furniture,1,5000
+11,04-03-2026,3,Rahul,Mumbai,101,Laptop,Electronics,1,55000
+12,09-03-2026,4,Sneha,Chennai,102,Smartphone,Electronics,2,25000
+13,14-03-2026,5,Karthik,Hyderabad,103,Headphones,Electronics,3,2500
+14,19-03-2026,6,Divya,Coimbatore,104,Keyboard,Accessories,2,1500
+15,24-03-2026,7,Vijay,Bangalore,105,Mouse,Accessories,4,800
+16,02-04-2026,8,Anjali,Mumbai,106,Office Chair,Furniture,2,7000
+17,07-04-2026,9,Rohit,Chennai,107,Study Table,Furniture,1,12000
+18,13-04-2026,1,Arun,Chennai,108,Monitor,Electronics,2,15000
+19,18-04-2026,2,Priya,Bangalore,109,Backpack,Accessories,3,1800
+20,26-04-2026,3,Rahul,Mumbai,110,Bookshelf,Furniture,2,5000
+21,03-05-2026,4,Sneha,Chennai,101,Laptop,Electronics,2,55000
+22,08-05-2026,5,Karthik,Hyderabad,102,Smartphone,Electronics,1,25000
+23,14-05-2026,6,Divya,Coimbatore,103,Headphones,Electronics,4,2500
+24,20-05-2026,7,Vijay,Bangalore,104,Keyboard,Accessories,3,1500
+25,27-05-2026,8,Anjali,Mumbai,105,Mouse,Accessories,5,800
+26,04-06-2026,9,Rohit,Chennai,106,Office Chair,Furniture,1,7000
+27,09-06-2026,1,Arun,Chennai,107,Study Table,Furniture,2,12000
+28,15-06-2026,2,Priya,Bangalore,108,Monitor,Electronics,1,15000
+29,21-06-2026,3,Rahul,Mumbai,109,Backpack,Accessories,4,1800
+30,28-06-2026,4,Sneha,Chennai,110,Bookshelf,Furniture,2,5000
